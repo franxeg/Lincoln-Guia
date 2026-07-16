@@ -71,6 +71,22 @@ class AboutScreen extends StatelessWidget {
               if (await canLaunchUrl(uri)) await launchUrl(uri);
             },
           ),
+          const SizedBox(height: 12),
+          Card(
+            color: const Color.fromARGB(200, 255, 255, 255),
+            child: ListTile(
+              leading: const CircleAvatar(
+                backgroundColor: Color(0xFF37474F),
+                child: Icon(Icons.privacy_tip, color: Colors.white),
+              ),
+              title: const Text('Política de privacidad', style: TextStyle(fontSize: 16, fontWeight: FontWeight.w500)),
+              trailing: const Icon(Icons.open_in_new),
+              onTap: () async {
+                final uri = Uri.parse('https://raw.githubusercontent.com/franxeg/guia-lincoln/main/PRIVACY.md');
+                if (await canLaunchUrl(uri)) await launchUrl(uri);
+              },
+            ),
+          ),
           const SizedBox(height: 24),
           Center(
             child: Text(
