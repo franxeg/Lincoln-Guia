@@ -26,7 +26,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "dev.gui.lin"
+        applicationId = "dev.gui.lincoln"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
