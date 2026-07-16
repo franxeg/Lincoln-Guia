@@ -19,13 +19,13 @@ class Turnos {
 
   factory Turnos.fromFirestore(Map<String, dynamic> data) {
     return Turnos(
-      lunes: data['lunes'] as String? ?? '',
-      martes: data['martes'] as String? ?? '',
-      miercoles: data['miercoles'] as String? ?? '',
-      jueves: data['jueves'] as String? ?? '',
-      viernes: data['viernes'] as String? ?? '',
-      sabado: data['sabado'] as String? ?? '',
-      domingo: data['domingo'] as String? ?? '',
+      lunes: data['Lunes'] as String? ?? '',
+      martes: data['Martes'] as String? ?? '',
+      miercoles: data['Miercoles'] as String? ?? '',
+      jueves: data['Jueves'] as String? ?? '',
+      viernes: data['Viernes'] as String? ?? '',
+      sabado: data['Sabado'] as String? ?? '',
+      domingo: data['Domingo'] as String? ?? '',
     );
   }
 }
