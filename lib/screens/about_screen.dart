@@ -18,7 +18,7 @@ class AboutScreen extends StatelessWidget {
           const Icon(Icons.location_city, size: 64, color: Color(0xFF1565C0)),
           const SizedBox(height: 16),
           const Text(
-            'Guía Lincoln',
+            'Lincoln Guía',
             textAlign: TextAlign.center,
             style: TextStyle(fontSize: 28, fontWeight: FontWeight.bold),
           ),

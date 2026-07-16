@@ -30,7 +30,7 @@ class GuiaLincolnApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Guía Lincoln',
+      title: 'Lincoln Guía',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(
