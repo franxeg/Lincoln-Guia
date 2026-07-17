@@ -82,7 +82,7 @@ class AboutScreen extends StatelessWidget {
               title: const Text('Política de privacidad', style: TextStyle(fontSize: 16, fontWeight: FontWeight.w500)),
               trailing: const Icon(Icons.open_in_new),
               onTap: () async {
-                final uri = Uri.parse('https://raw.githubusercontent.com/franxeg/guia-lincoln/main/PRIVACY.md');
+                final uri = Uri.parse('https://github.com/franxeg/Lincoln-Guia/blob/main/PRIVACY.md');
                 if (await canLaunchUrl(uri)) await launchUrl(uri);
               },
             ),
